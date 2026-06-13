@@ -13,7 +13,7 @@ export default function LandingPage() {
             to="/"
             className="text-2xl font-bold text-blue-600"
           >
-            QR Learning
+            Quroisity
           </Link>
 
           <div className="flex items-center gap-3">
